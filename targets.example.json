@@ -1,0 +1,5 @@
+[
+  { "id": "w3schools",    "name": "W3Schools HTML forms page", "url": "https://www.w3schools.com/html/html_forms.asp" },
+  { "id": "wikipedia",    "name": "Wikipedia portal (search form only)", "url": "https://www.wikipedia.org/" },
+  { "id": "example-com",  "name": "Example Domain (no form at all)", "url": "https://example.com/" }
+]
